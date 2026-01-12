@@ -1,0 +1,87 @@
+---
+title: "UN Votes"
+author: "Your name"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+## Introduction
+
+In this application exercise, we will explore voting patterns in the United Nations General Assembly. We will use data from the **unvotes** package, which contains information about UN votes from 1946 to 2019.
+
+## Packages
+
+We will use the following packages in this analysis:
+
+```{r load-packages, message = FALSE, warning = FALSE}
+library(tidyverse)
+library(unvotes)
+library(lubridate)
+```
+
+## Data
+
+The **unvotes** package provides three datasets:
+
+- `un_votes`: Information about each country's vote on each resolution
+- `un_roll_calls`: Information about each roll call vote
+- `un_roll_call_issues`: Issue classifications for roll call votes
+
+Let's take a look at the structure of these datasets:
+
+```{r view-data}
+# View the first few rows of un_votes
+un_votes
+
+# View the first few rows of un_roll_calls
+un_roll_calls
+
+# View the first few rows of un_roll_call_issues
+un_roll_call_issues
+```
+
+## Analysis
+
+### Exercise 1
+
+How many votes are in the dataset?
+
+```{r count-votes}
+# Add code here
+```
+
+### Exercise 2
+
+Filter for votes by the United States. How many votes has the US cast?
+
+```{r us-votes}
+# Add code here
+```
+
+### Exercise 3
+
+Create a data frame that contains the votes for the US, UK, France, and China. Join this data with the roll call issues data.
+
+```{r join-data}
+# Add code here
+```
+
+### Exercise 4
+
+Visualize the percentage of "yes" votes over time for each country. What patterns do you observe?
+
+```{r visualize-votes}
+# Add code here
+```
+
+### Exercise 5
+
+Now let's focus on votes related to colonialism. Filter for votes on issues classified as "Colonialism" and visualize the percentage of "yes" votes over time for each country.
+
+```{r colonialism-votes}
+# Add code here
+```
+
+## Conclusion
+
+Summarize your findings here.
